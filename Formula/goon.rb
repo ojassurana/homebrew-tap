@@ -4,7 +4,7 @@ class Goon < Formula
   url "https://gooner-api.code-df4.workers.dev/download/goon.mjs", using: :nounzip
   version "0.1.0"
   sha256 "01b5bb66cce774c0f6762e30e162b0650f7cf855092a6eb3f9c1c6de3623b0f5"
-  license "UNLICENSED"
+  license :cannot_represent
 
   depends_on "node"
 
